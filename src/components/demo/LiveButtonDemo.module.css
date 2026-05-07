@@ -1,0 +1,434 @@
+/* ---- Primary ---- */
+.btnPrimary {
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background 200ms ease, transform 120ms ease;
+}
+.btnPrimary:hover { background: #4f52e0; transform: translateY(-1px); }
+.btnPrimary:active { transform: translateY(0); }
+.btnPrimary:disabled { opacity: 0.38; cursor: not-allowed; pointer-events: none; }
+
+.btnPrimaryLg {
+  padding: 16px 40px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: all 200ms ease;
+  box-shadow: 0 4px 20px rgba(99,102,241,0.4);
+}
+.btnPrimaryLg:hover { background: #4f52e0; box-shadow: 0 6px 28px rgba(99,102,241,0.55); transform: translateY(-2px); }
+
+.btnPill {
+  padding: 10px 28px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnPill:hover { background: #4f52e0; transform: scale(1.04); }
+
+.btnPrimarySm {
+  padding: 6px 14px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.78rem;
+  border: none;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnPrimarySm:hover { background: #4f52e0; }
+
+.btnDanger {
+  padding: 10px 24px;
+  background: #ef4444;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnDanger:hover { background: #dc2626; transform: translateY(-1px); }
+
+/* ---- Secondary ---- */
+.btnOutline {
+  padding: 10px 24px;
+  background: transparent;
+  color: #6366f1;
+  border: 1.5px solid #6366f1;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnOutline:hover { background: rgba(99,102,241,0.12); transform: translateY(-1px); }
+.btnOutline:disabled { opacity: 0.38; cursor: not-allowed; pointer-events: none; }
+
+.btnGhost {
+  padding: 10px 20px;
+  background: transparent;
+  color: #9ca3af;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnGhost:hover { background: rgba(255,255,255,0.06); color: #e5e7eb; }
+
+.btnSoft {
+  padding: 10px 22px;
+  background: rgba(99,102,241,0.15);
+  color: #a5b4fc;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnSoft:hover { background: rgba(99,102,241,0.25); color: #c7d2fe; }
+
+.btnLink {
+  background: none;
+  border: none;
+  color: #6366f1;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color 200ms ease, color 200ms ease;
+}
+.btnLink:hover { color: #818cf8; border-bottom-color: #818cf8; }
+
+/* ---- Icon ---- */
+.btnIconSq {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnIconSq:hover { background: rgba(99,102,241,0.15); color: #a5b4fc; border-color: rgba(99,102,241,0.4); }
+
+.btnIconRound {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #6366f1;
+  border-radius: 50%;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(99,102,241,0.45);
+  transition: all 200ms ease;
+}
+.btnIconRound:hover { background: #4f52e0; transform: scale(1.08); }
+
+.btnIconLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnIconLabel:hover { background: #4f52e0; transform: translateY(-1px); }
+
+.btnIconTrailing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px 10px 22px;
+  background: transparent;
+  color: #6366f1;
+  border: 1.5px solid #6366f1;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnIconTrailing:hover { background: rgba(99,102,241,0.12); gap: 12px; }
+
+/* ---- Animated ---- */
+.pulseWrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.btnPulse {
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+.btnPulse::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 12px;
+  background: rgba(99,102,241,0.4);
+  animation: pulse-ring 1.8s ease-out infinite;
+  z-index: -1;
+}
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+.btnShimmer {
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.btnShimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+  animation: shimmer 2.2s infinite;
+}
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 160%; }
+}
+
+.btnBounce {
+  padding: 10px 24px;
+  background: #f59e0b;
+  color: #1a1a2e;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background 200ms ease;
+}
+.btnBounce:hover { animation: bounce 0.5s ease; }
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  30% { transform: translateY(-8px); }
+  60% { transform: translateY(-3px); }
+}
+
+.btnSlide {
+  padding: 10px 24px;
+  background: transparent;
+  color: #6366f1;
+  border: 1.5px solid #6366f1;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: color 250ms ease;
+}
+.btnSlide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #6366f1;
+  transform: translateX(-101%);
+  transition: transform 250ms ease;
+  z-index: 0;
+}
+.btnSlide span {
+  position: relative;
+  z-index: 1;
+}
+.btnSlide:hover { color: #fff; }
+.btnSlide:hover::before { transform: translateX(0); }
+
+.btnRipple {
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+@keyframes ripple-anim {
+  to { transform: scale(2.5); opacity: 0; }
+}
+
+/* ---- State ---- */
+.btnLoading {
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 140px;
+  justify-content: center;
+  transition: opacity 200ms;
+}
+.btnLoading.isLoading { opacity: 0.8; cursor: not-allowed; }
+
+.spinner {
+  width: 15px;
+  height: 15px;
+  border: 2px solid rgba(255,255,255,0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+  display: inline-block;
+  flex-shrink: 0;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.btnSuccessState {
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  min-width: 130px;
+  transition: background 350ms ease, transform 150ms ease;
+}
+.btnSuccessState.success { background: #059669; transform: scale(1.03); }
+.btnSuccessState:hover:not(.success) { background: #4f52e0; }
+
+.btnToggle {
+  padding: 10px 22px;
+  background: rgba(255,255,255,0.05);
+  color: #9ca3af;
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.btnToggle.active { background: rgba(245,158,11,0.15); color: #fbbf24; border-color: rgba(245,158,11,0.5); }
+
+/* ---- Gradient ---- */
+.btnGradPP {
+  padding: 11px 26px;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: opacity 200ms, transform 200ms;
+  box-shadow: 0 4px 18px rgba(236,72,153,0.35);
+}
+.btnGradPP:hover { opacity: 0.88; transform: translateY(-2px); }
+
+.btnGradCB {
+  padding: 11px 26px;
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: opacity 200ms, transform 200ms;
+  box-shadow: 0 4px 18px rgba(59,130,246,0.35);
+}
+.btnGradCB:hover { opacity: 0.88; transform: translateY(-2px); }
+
+.btnGradOY {
+  padding: 11px 26px;
+  background: linear-gradient(135deg, #f97316, #eab308);
+  color: #1a1a2e;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: opacity 200ms, transform 200ms;
+  box-shadow: 0 4px 18px rgba(234,179,8,0.35);
+}
+.btnGradOY:hover { opacity: 0.9; transform: translateY(-2px); }
+
+.btnNeon {
+  padding: 11px 26px;
+  background: rgba(99,102,241,0.1);
+  color: #a5b4fc;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 1px solid #6366f1;
+  cursor: pointer;
+  transition: all 200ms ease;
+  box-shadow: 0 0 12px rgba(99,102,241,0.3), inset 0 0 12px rgba(99,102,241,0.05);
+}
+.btnNeon:hover { box-shadow: 0 0 24px rgba(99,102,241,0.6), inset 0 0 16px rgba(99,102,241,0.15); color: #c7d2fe; background: rgba(99,102,241,0.18); }
+
+/* Enlarged variant */
+.large.btnPrimary,
+.large.btnPrimaryLg,
+.large.btnPill,
+.large.btnDanger,
+.large.btnOutline,
+.large.btnGhost,
+.large.btnSoft,
+.large.btnShimmer,
+.large.btnBounce,
+.large.btnSlide,
+.large.btnRipple,
+.large.btnGradPP,
+.large.btnGradCB,
+.large.btnGradOY,
+.large.btnNeon {
+  padding: 14px 36px;
+  font-size: 1rem;
+}
